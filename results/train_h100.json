@@ -1,0 +1,266 @@
+{
+  "env": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "driver": "580.159.03",
+    "torch": "2.9.1+cu128",
+    "triton": "3.5.1",
+    "cuda": "12.8",
+    "git_commit": "9fdc0f6",
+    "git_dirty": false,
+    "timestamp": "2026-12-04T16:55:48"
+  },
+  "rows": [
+    {
+      "kernels": "eager",
+      "compile": false,
+      "batch": 4,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 188.8857745565474,
+      "tokens_per_s": 43370.12683582232,
+      "peak_mem_gb": 34.610305309295654,
+      "loss": 0.008866557851433754,
+      "repeats": 3,
+      "tokens_per_s_min": 43325.29331018295,
+      "tokens_per_s_max": 43414.726807473104,
+      "tokens_per_s_all": [
+        43325.29331018295,
+        43370.12683582232,
+        43414.726807473104
+      ],
+      "mode": "fixed_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "eager",
+      "compile": false,
+      "batch": 8,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 362.13133558630943,
+      "tokens_per_s": 45243.254007481715,
+      "peak_mem_gb": 60.77653455734253,
+      "loss": 0.012235661037266254,
+      "repeats": 3,
+      "tokens_per_s_min": 45206.523926891176,
+      "tokens_per_s_max": 45304.12504240154,
+      "tokens_per_s_all": [
+        45206.523926891176,
+        45243.254007481715,
+        45304.12504240154
+      ],
+      "mode": "max_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "eager",
+      "compile": true,
+      "batch": 4,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 136.12550627440214,
+      "tokens_per_s": 60179.757814722434,
+      "peak_mem_gb": 20.212592601776123,
+      "loss": 0.008864999748766422,
+      "repeats": 3,
+      "tokens_per_s_min": 60163.77632566662,
+      "tokens_per_s_max": 60333.480845679835,
+      "tokens_per_s_all": [
+        60163.77632566662,
+        60179.757814722434,
+        60333.480845679835
+      ],
+      "mode": "fixed_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "eager",
+      "compile": true,
+      "batch": 16,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 501.96216227486735,
+      "tokens_per_s": 65279.82079664544,
+      "peak_mem_gb": 54.07553815841675,
+      "loss": 0.016600893810391426,
+      "repeats": 3,
+      "tokens_per_s_min": 65237.19164119423,
+      "tokens_per_s_max": 65327.326145505016,
+      "tokens_per_s_all": [
+        65237.19164119423,
+        65279.82079664544,
+        65327.326145505016
+      ],
+      "mode": "max_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "liger",
+      "compile": false,
+      "batch": 4,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 148.3814150094986,
+      "tokens_per_s": 55209.07048551594,
+      "peak_mem_gb": 18.392253398895264,
+      "loss": 0.00887409970164299,
+      "repeats": 3,
+      "tokens_per_s_min": 55006.814739518726,
+      "tokens_per_s_max": 55310.36712470957,
+      "tokens_per_s_all": [
+        55006.814739518726,
+        55209.07048551594,
+        55310.36712470957
+      ],
+      "mode": "fixed_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "liger",
+      "compile": false,
+      "batch": 24,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 749.6305296197534,
+      "tokens_per_s": 65568.30072666881,
+      "peak_mem_gb": 65.50352048873901,
+      "loss": 0.03345467895269394,
+      "repeats": 3,
+      "tokens_per_s_min": 65464.589176459034,
+      "tokens_per_s_max": 65624.73566749608,
+      "tokens_per_s_all": [
+        65464.589176459034,
+        65568.30072666881,
+        65624.73566749608
+      ],
+      "mode": "max_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "ours",
+      "compile": false,
+      "batch": 4,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 137.87785340100527,
+      "tokens_per_s": 59414.908180897684,
+      "peak_mem_gb": 18.78050184249878,
+      "loss": 0.008871234022080898,
+      "repeats": 3,
+      "tokens_per_s_min": 59350.431525622604,
+      "tokens_per_s_max": 59419.641958141976,
+      "tokens_per_s_all": [
+        59350.431525622604,
+        59414.908180897684,
+        59419.641958141976
+      ],
+      "mode": "fixed_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "ours",
+      "compile": false,
+      "batch": 24,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 756.3201326876879,
+      "tokens_per_s": 64988.35331188606,
+      "peak_mem_gb": 66.55808210372925,
+      "loss": 0.03341396152973175,
+      "repeats": 3,
+      "tokens_per_s_min": 64824.32426926013,
+      "tokens_per_s_max": 65154.70773004967,
+      "tokens_per_s_all": [
+        64824.32426926013,
+        64988.35331188606,
+        65154.70773004967
+      ],
+      "mode": "max_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "ours",
+      "compile": true,
+      "batch": 4,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 135.36508781835437,
+      "tokens_per_s": 60517.81986055959,
+      "peak_mem_gb": 18.77854871749878,
+      "loss": 0.008840057998895645,
+      "repeats": 3,
+      "tokens_per_s_min": 60498.24127267299,
+      "tokens_per_s_max": 60575.73865144734,
+      "tokens_per_s_all": [
+        60498.24127267299,
+        60517.81986055959,
+        60575.73865144734
+      ],
+      "mode": "fixed_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "ours",
+      "compile": true,
+      "batch": 24,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 737.4024523422122,
+      "tokens_per_s": 66655.59606410102,
+      "peak_mem_gb": 66.55808210372925,
+      "loss": 0.033496394753456116,
+      "repeats": 3,
+      "tokens_per_s_min": 66647.35019329522,
+      "tokens_per_s_max": 66691.7174211252,
+      "tokens_per_s_all": [
+        66647.35019329522,
+        66655.59606410102,
+        66691.7174211252
+      ],
+      "mode": "max_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "ours_cuda",
+      "compile": false,
+      "batch": 4,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 140.0928028859198,
+      "tokens_per_s": 58475.52359039386,
+      "peak_mem_gb": 18.78050184249878,
+      "loss": 0.008854053914546967,
+      "repeats": 3,
+      "tokens_per_s_min": 58463.7397404533,
+      "tokens_per_s_max": 58722.88245027109,
+      "tokens_per_s_all": [
+        58463.7397404533,
+        58475.52359039386,
+        58722.88245027109
+      ],
+      "mode": "fixed_batch",
+      "git_commit": "9fdc0f6"
+    },
+    {
+      "kernels": "ours_cuda",
+      "compile": false,
+      "batch": 24,
+      "seq": 2048,
+      "params": 1498482688,
+      "step_ms": 761.8716320022941,
+      "tokens_per_s": 64514.80529708449,
+      "peak_mem_gb": 66.55808210372925,
+      "loss": 0.03343807905912399,
+      "repeats": 3,
+      "tokens_per_s_min": 64429.92092415918,
+      "tokens_per_s_max": 64562.02609058766,
+      "tokens_per_s_all": [
+        64429.92092415918,
+        64514.80529708449,
+        64562.02609058766
+      ],
+      "mode": "max_batch",
+      "git_commit": "9fdc0f6"
+    }
+  ]
+}
